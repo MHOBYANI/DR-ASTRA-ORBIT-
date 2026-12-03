@@ -1,0 +1,42 @@
+@use 'variables' as *;
+@use 'animations';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background-color: $bg-primary;
+  color: $text-primary;
+  margin: 0;
+}
+
+/* Low-vision & high-contrast accessibility mode */
+.a11y-large-text {
+  font-size: 112.5%;
+}
+
+.a11y-large-text .text-xs {
+  font-size: 0.875rem;
+  line-height: 1.35rem;
+}
+
+.a11y-large-text .text-sm {
+  font-size: 1rem;
+  line-height: 1.5rem;
+}
+
+.a11y-high-contrast button,
+.a11y-high-contrast select,
+.a11y-high-contrast input {
+  border-color: rgba(34, 211, 238, 0.55);
+}
+
+.a11y-high-contrast *:focus-visible {
+  outline: 3px solid #22d3ee;
+  outline-offset: 2px;
+}

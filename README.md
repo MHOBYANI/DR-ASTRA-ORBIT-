@@ -1,2 +1,15 @@
-# DR-ASTRA-ORBIT-
-Dr. Astra is the offline clinical decision support AI agent you built with team AstraOrbit Health for the NASA International Space Apps Challenge. It provides plain-English emergency diagnostics, responds to voice prompts, greets the commander using the login name, and exports readable PDF reports.
+# AstraOrbit Health — Dr. Astra
+
+Offline clinical decision support and astronaut medical interface prototype developed for the NASA Space Apps Challenge.
+
+## Key Features
+
+* Biometric sign-in and sign-out flow (fingerprint, RFID access card, and retinal scan)
+* Interactive rotatable body scan interface with accessibility options for wheelchair users and limb amputations
+* Dr. Astra offline diagnostic assistant with plain-English emergency guidance and voice prompts
+* Medication shelf tracking and report export
+
+## Project Contents
+
+* Web application source files and configuration
+* `AstraOrbit_Health_Presentation_7slides.pptx` project deck

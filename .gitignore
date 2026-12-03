@@ -1,0 +1,13 @@
+node_modules
+dist
+godaddy-upload
+.env
+.env.local
+presentation_assets
+video_assets
+*.mp4
+*.pptx
+node_modules/
+dist/
+godaddy-upload/
+*.zip
